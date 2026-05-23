@@ -1,11 +1,13 @@
-# 📱 LAB_21_SAS_Houda — Application Android Capteurs
+# LAB_21_SAS_Houda — Application Android Capteurs
 
 > Lab Android développé dans le cadre du cours SAS (Systèmes Avancés et Systèmes embarqués).  
 > L'application exploite les capteurs embarqués d'un smartphone Android via l'API `SensorManager`.
 
+<img width="322" height="739" alt="image" src="https://github.com/user-attachments/assets/a2838317-908a-4cf4-a87e-6b6f25b939bc" />
+
 ---
 
-## 🎯 Objectifs pédagogiques
+## Objectifs pédagogiques
 
 - Comprendre le rôle de `SensorManager` dans Android
 - Lister les capteurs disponibles sur un dispositif
@@ -17,7 +19,7 @@
 
 ---
 
-## 🗂️ Structure du projet
+## Structure du projet
 
 ```
 app/src/main/java/com/example/lab_21_sas_houda/
@@ -48,7 +50,7 @@ res/
 
 ---
 
-## 🧩 Fonctionnalités par partie
+## Fonctionnalités par partie
 
 | Partie | Écran | Capteur(s) utilisé(s) | Description |
 |--------|-------|----------------------|-------------|
@@ -136,5 +138,5 @@ L'émulateur Android Studio permet de simuler les capteurs virtuels :
 
 ## 👩‍💻 Auteur
 
-**Houda** — LAB 21 SAS  
+**Houda SAS** — LAB 21  
 Université / Établissement — 2026
