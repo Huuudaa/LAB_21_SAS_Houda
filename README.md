@@ -68,7 +68,7 @@ res/
 
 ---
 
-## 🔬 Algorithmes clés
+##  Algorithmes clés
 
 ### Filtre passe-bas (Reconnaissance d'activité)
 Permet d'isoler la composante gravitationnelle de l'accélération mesurée :
@@ -91,7 +91,7 @@ float azimuth = (float) Math.toDegrees(orientation[0]);
 
 ---
 
-## ⚙️ Configuration requise
+##  Configuration requise
 
 | Paramètre | Valeur |
 |-----------|--------|
@@ -103,7 +103,7 @@ float azimuth = (float) Math.toDegrees(orientation[0]);
 
 ---
 
-## 🔐 Permissions
+##  Permissions
 
 ```xml
 <!-- Requise pour le compteur de pas sur Android 10+ -->
@@ -114,7 +114,7 @@ La permission est demandée dynamiquement au runtime lors de l'ouverture du frag
 
 ---
 
-## 🖥️ Test avec l'émulateur Android
+##  Test avec l'émulateur Android
 
 L'émulateur Android Studio permet de simuler les capteurs virtuels :
 
@@ -127,7 +127,7 @@ L'émulateur Android Studio permet de simuler les capteurs virtuels :
 
 ---
 
-## 🚀 Lancer le projet
+##  Lancer le projet
 
 1. Ouvrir le projet dans **Android Studio**
 2. Attendre la synchronisation Gradle
@@ -136,7 +136,7 @@ L'émulateur Android Studio permet de simuler les capteurs virtuels :
 
 ---
 
-## 👩‍💻 Auteur
+##  Auteur
 
 **Houda SAS** — LAB 21  
 Université / Établissement — 2026
