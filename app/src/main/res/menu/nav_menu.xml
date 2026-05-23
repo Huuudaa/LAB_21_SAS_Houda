@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/menu_sensors"
+            android:icon="@android:drawable/ic_menu_info_details"
+            android:title="Sensors" />
+
+        <item
+            android:id="@+id/menu_temperature"
+            android:icon="@android:drawable/ic_menu_day"
+            android:title="Température" />
+
+        <item
+            android:id="@+id/menu_humidity"
+            android:icon="@android:drawable/ic_menu_compass"
+            android:title="Humidité" />
+
+        <item
+            android:id="@+id/menu_proximity"
+            android:icon="@android:drawable/ic_menu_recent_history"
+            android:title="Proximité" />
+
+        <item
+            android:id="@+id/menu_magnetic"
+            android:icon="@android:drawable/ic_menu_mapmode"
+            android:title="Magnetic" />
+
+        <item
+            android:id="@+id/menu_accelerometer"
+            android:icon="@android:drawable/ic_menu_rotate"
+            android:title="Accéléromètre" />
+
+        <item
+            android:id="@+id/menu_gravity"
+            android:icon="@android:drawable/ic_menu_sort_by_size"
+            android:title="Gravité" />
+
+        <item
+            android:id="@+id/menu_gyroscope"
+            android:icon="@android:drawable/ic_menu_rotate"
+            android:title="Gyroscope" />
+
+        <item
+            android:id="@+id/menu_steps"
+            android:icon="@android:drawable/ic_menu_directions"
+            android:title="Compteur de pas" />
+
+        <item
+            android:id="@+id/menu_compass"
+            android:icon="@android:drawable/ic_menu_compass"
+            android:title="Boussole" />
+
+        <item
+            android:id="@+id/menu_activity"
+            android:icon="@android:drawable/ic_menu_manage"
+            android:title="Reconnaissance d'activité" />
+
+    </group>
+
+</menu>
